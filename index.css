@@ -1,0 +1,30 @@
+#signupform{
+    border: 2px solid green;
+    /* width: 50vw; */
+    height: 90vh;
+    padding: 40px 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    margin-bottom: 20px;
+    height: 35px;
+    border-radius: 7px;
+    border: 1px solid green;
+    padding-left: 15px;
+}
+
+button{
+    background-color: green;
+    color: white;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+}
+
+#errorMsg{
+    color: red;
+    font-size: 20px;
+}
